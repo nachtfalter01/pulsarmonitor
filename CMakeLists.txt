@@ -17,9 +17,11 @@ endif()
 add_executable(pulsar_battery_monitor
     include/driver/device.hpp
     include/driver/pulsar.hpp
+    include/driver/battery_service.hpp
     include/display/widget.hpp
     src/driver/device.cpp
     src/driver/pulsar.cpp
+    src/driver/battery_service.cpp
     src/display/widget.cpp
     src/main.cpp
 )
