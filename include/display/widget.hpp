@@ -1,12 +1,11 @@
 #pragma once
 
-#include <gtkmm/window.h>
-
 namespace display
 {
-class Window : public Gtk::Window
+class TrayIcon
 {
 public:
-	Window();
+	TrayIcon();
+	~TrayIcon();
 };
 } // namespace display

@@ -1,10 +1,15 @@
-#include "driver/pulsar.hpp"
+#include "driver/device.hpp"
+#include <driver/pulsar.hpp>
 
-driver::reply driver::read_battery()
+driver::pulsar::reply driver::pulsar::read_battery()
 {
 	return reply::none;
 }
 
-void driver::poll()
+void driver::pulsar::poll()
 {
+	for (const DeviceVersion& device : devices)
+	{
+		// do something
+	}
 }
